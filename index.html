@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Animated Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img src="profile.jpg" class="profile">
+    <h1 class="fade-in">Hi, I'm qinleang 👋</h1>
+    <p class="fade-in delay">Beginner Web Developer</p>
+    <button onclick="scrollToSection()">Contact Me</button>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="card slide-up">
+    <h2>About Me</h2>
+    <p>
+      I'm learning HTML, CSS, and JavaScript.  
+      I want to become a web developer and change my life.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="card slide-up">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="card slide-up" id="contact">
+    <h2>Contact Me</h2>
+    <input type="text" id="name" placeholder="Your Name">
+    <button onclick="sendMessage()">Send</button>
+  </section>
+
+  <footer>
+    © 2026 My Portfolio
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
